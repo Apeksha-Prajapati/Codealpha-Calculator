@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator-container {
+    text-align: center;
+}
+
+.title {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.calculator {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 30px rgba(0,0,0,0.4);
+    display: inline-block;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    background: #1e272e;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
+}
+
+.btn {
+    background: #485460;
+    border: none;
+    height: 60px;
+    font-size: 1.5rem;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background: #808e9b;
+    transform: scale(1.05);
+}
+
+.equal {
+    background: #44bd32;
+}
+
+.equal:hover {
+    background: #4cd137;
+}
+
+.clear {
+    background: #e84118;
+}
+
+.clear:hover {
+    background: #ff5e57;
+}
+
+.backspace {
+    background: #ffa502;
+}
+
+.backspace:hover {
+    background: #ffbe76;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.footer {
+    color: white;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
